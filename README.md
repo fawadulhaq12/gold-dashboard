@@ -1,6 +1,11 @@
 # Gold & Geopolitics: Can News Predict Gold?
 
 ### An interactive machine-learning research dashboard exploring the relationship between gold prices, macroeconomic indicators and geopolitical events.
+<p align="center">
+  <img src="assets/dashboard-overview.png"
+       alt="Gold and Geopolitics Dashboard"
+       width="100%">
+</p>
 
 Can geopolitical tensions help predict gold price movements? Does adding news data improve machine-learning forecasts, or do traditional market indicators perform just as well?
 
